@@ -1,1 +1,1 @@
-Installation Tutorial:
+Installation Tutorial: https://github.com/Bluscream/NoX/wiki/Installation-Tutorial
