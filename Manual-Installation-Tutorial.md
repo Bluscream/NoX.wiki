@@ -15,6 +15,8 @@ Select "LUA Plugin" and click on "Settings".
 
 Make sure that NoX exists in the "LUA Modules" window and its checkbox is checked.
 
+Click [here](http://i.imgur.com/asOkiGZ.png) for a picture how it should look like.
+
 Click on "OK" and on "Close" to close the windows.
 
 ## Success
