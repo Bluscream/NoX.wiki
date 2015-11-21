@@ -1,5 +1,3 @@
-If this tutorial does not work for you don't give up, try [this](tut2).
-
 ## Download
 First of all download the source packed as ZIP [here](https://github.com/Bluscream/NoX/archive/master.zip).
 
