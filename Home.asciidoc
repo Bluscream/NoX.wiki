@@ -1,6 +1,9 @@
 ##Installation
 Installation Tutorial: https://github.com/Bluscream/NoX/wiki/Installation-Tutorial
-Manual Installation Tutorial: (Manual-Installation-Tutorial)
+
+Manual Installation Tutorial: https://github.com/Bluscream/NoX/wiki/Installation-Tutorial
 
 #Configuration
-How-to-edit Tutorial: https://github.com/Bluscream/NoX/wiki/How-to-edit-Tutorial
+Settings Tutorial: https://github.com/Bluscream/NoX/wiki/How-to-edit-Tutorial
+
+Anti-Channel-Ban Tutorial: https://github.com/Bluscream/NoX/wiki/Anti-Channel-Ban-Tutorial
