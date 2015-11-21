@@ -1,1 +1,1 @@
-test
+The Anti Channel-Ban function is a bit more complicated than the others that's why i gave it a own tutorial.
