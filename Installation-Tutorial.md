@@ -26,3 +26,5 @@ If the plugin is working correctly you will see
 
 > Loading NoX...
 > No X Module v1.1 by CHRiiS,Bluscream loaded successfully!
+
+in the chat whenever the plugin loads. Have fun!
