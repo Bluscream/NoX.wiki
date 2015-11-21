@@ -1,1 +1,6 @@
+##Installation
 Installation Tutorial: https://github.com/Bluscream/NoX/wiki/Installation-Tutorial
+Manual Installation Tutorial: (Manual-Installation-Tutorial)
+
+#Configuration
+How-to-edit Tutorial: https://github.com/Bluscream/NoX/wiki/How-to-edit-Tutorial
