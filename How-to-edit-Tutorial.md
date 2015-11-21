@@ -1,6 +1,6 @@
 Just open the "settings.lua" file with your favorite editor and use it to set everything up.
 
-```
+```lua
 active = true, -- Enable the script.
 debug = false, -- The script show debug messages.
 failsave = false, -- If the antichannelban is not working as intended set this to true and try again.
