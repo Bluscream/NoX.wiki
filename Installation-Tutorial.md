@@ -1,4 +1,4 @@
-If this tutorial does not work for you don't give up, try [this](tut2).
+If this tutorial does not work for you don't give up, try [this](Manual-Installation-Tutorial).
 
 ## Download
 First of all download the prepacked LUA script [here](https://github.com/Bluscream/NoX/releases/latest).
