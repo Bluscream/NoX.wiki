@@ -94,7 +94,7 @@ SpamGroups = { 20, 5 }, -- Channel Group ID's that should be detected as "Channe
 
 Now restart your client to reload the script and you should not get channel-banned there anymore.
 
-### Troubleshooting
+## Troubleshooting
 
 If you get any unwanted behaviour just set the groups to
 
@@ -103,4 +103,4 @@ BanGroups = { 0 }, -- Channel Group ID's that should be detected as "Channel-Ban
 SpamGroups = { 0 }, -- Channel Group ID's that should be detected as "Channel-Anti-Spam" groups.
 ```
 
-And wait for the next version where i will add multiple server support.
+and restore your backed up "ts3clientui_qt.secrets.conf" file.
