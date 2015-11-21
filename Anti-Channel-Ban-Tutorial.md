@@ -88,6 +88,19 @@ So we remove everything else from groups and add the groups to the settings.lua
 Now it should look like:
 
 ```lua
-BanGroups = { 8, 40  }, -- Channel Group ID's that should be detected as "Channel-Ban" groups.
+BanGroups = { 8, 40 }, -- Channel Group ID's that should be detected as "Channel-Ban" groups.
 SpamGroups = { 20, 5 }, -- Channel Group ID's that should be detected as "Channel-Anti-Spam" groups.
 ```
+
+Now restart your client to reload the script and you should not get channel-banned there anymore.
+
+### Troubleshooting
+
+If you get any unwanted behaviour just set the groups to
+
+```lua
+BanGroups = { 0 }, -- Channel Group ID's that should be detected as "Channel-Ban" groups.
+SpamGroups = { 0 }, -- Channel Group ID's that should be detected as "Channel-Anti-Spam" groups.
+```
+
+And wait for the next version where i will add multiple server support.
